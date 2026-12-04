@@ -1,0 +1,1 @@
+//Resolves file paths and prevents access outside the permitted directory.

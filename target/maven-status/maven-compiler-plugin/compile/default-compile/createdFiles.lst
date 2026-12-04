@@ -1,0 +1,8 @@
+com\oasis\shared\event\ModuleType.class
+com\oasis\shared\event\SecurityEvent.class
+com\oasis\shared\event\SecurityEventService.class
+com\oasis\shared\event\EventType.class
+com\oasis\OasisApplication.class
+ResponseAction.class
+com\oasis\shared\config\SecurityConfig.class
+com\oasis\shared\enums\Severity.class

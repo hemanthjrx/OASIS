@@ -1,0 +1,1 @@
+//Validates files and coordinates the scanning process.

@@ -1,0 +1,1 @@
+//Represents records of security activities and administrative actions.

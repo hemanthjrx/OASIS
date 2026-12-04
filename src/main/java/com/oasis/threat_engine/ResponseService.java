@@ -1,0 +1,1 @@
+//Manages security responses such as alerts and IP blocking.

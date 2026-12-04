@@ -1,0 +1,1 @@
+//Represents an individual user's active session.

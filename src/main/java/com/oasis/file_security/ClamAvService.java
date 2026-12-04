@@ -1,0 +1,1 @@
+//Communicates with ClamAV to scan files for malware.

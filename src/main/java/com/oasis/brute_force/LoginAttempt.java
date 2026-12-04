@@ -1,0 +1,1 @@
+//Represents and stores login attempt information.

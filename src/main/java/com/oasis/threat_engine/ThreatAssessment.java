@@ -1,0 +1,1 @@
+//Represents the result of a threat assessment.
